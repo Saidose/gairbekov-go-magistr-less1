@@ -152,7 +152,7 @@ func processLine(body string) {
 		if freeBytesPerSecond < 0 {
 			freeBytesPerSecond = 0
 		}
-		freeMbit := freeBytesPerSec / bitsInMbit
+		freeMbit := freeBytesPerSecond / bitsInMbit
 		fmt.Printf("Network bandwidth usage high: %d Mbit/s available\n", int(freeMbit))
 	}
 }
